@@ -1,0 +1,332 @@
+2026-03-13 10:48:54 [info]: ✅ MongoDB connected: localhost
+2026-03-13 10:48:54 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-13 10:48:54 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-13 10:55:54 [info]: [0mGET /api/admin/me [33m401[0m 1079.708 ms - 55[0m
+2026-03-13 10:55:55 [info]: [0mGET /api/custom-orders [33m401[0m 1.275 ms - 55[0m
+2026-03-13 10:55:55 [info]: [0mGET /api/inquiries [33m401[0m 0.573 ms - 55[0m
+2026-03-13 10:55:57 [info]: [0mGET /api/designs [32m200[0m 2898.427 ms - 339[0m
+2026-03-13 10:58:36 [info]: [0mGET /api/designs?category=gallery [32m200[0m 2556.438 ms - 36[0m
+2026-03-13 11:00:31 [info]: Admin login: admin from ::1
+2026-03-13 11:00:31 [info]: [0mPOST /api/admin/login [32m200[0m 1856.890 ms - 307[0m
+2026-03-13 11:00:31 [info]: [0mGET /api/admin/me [32m200[0m 172.042 ms - 195[0m
+2026-03-13 11:00:31 [info]: [0mGET /api/designs [36m304[0m 4.631 ms - -[0m
+2026-03-13 11:00:33 [info]: [0mGET /api/inquiries [32m200[0m 1710.374 ms - 55[0m
+2026-03-13 11:00:33 [info]: [0mGET /api/custom-orders [32m200[0m 1717.107 ms - 65[0m
+2026-03-13 11:02:23 [info]: [0mPOST /api/inquiries [32m201[0m 2164.510 ms - 101[0m
+2026-03-13 11:02:25 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe19abbasm15273343f8f.6 - gsmtp
+2026-03-13 11:03:37 [info]: [0mGET /api/admin/me [36m304[0m 4.470 ms - -[0m
+2026-03-13 11:03:37 [info]: [0mGET /api/designs [36m304[0m 4.370 ms - -[0m
+2026-03-13 11:03:37 [info]: [0mGET /api/custom-orders [36m304[0m 72.841 ms - -[0m
+2026-03-13 11:03:38 [info]: [0mGET /api/inquiries [32m200[0m 302.207 ms - 302[0m
+2026-03-13 11:03:57 [info]: [0mGET /api/custom-orders [36m304[0m 425.824 ms - -[0m
+2026-03-13 11:04:06 [info]: [0mGET /api/custom-orders?status=In%20Progress [32m200[0m 2427.082 ms - 65[0m
+2026-03-13 11:04:07 [info]: [0mGET /api/custom-orders?status=Completed [32m200[0m 5.856 ms - 65[0m
+2026-03-13 11:04:09 [info]: [0mGET /api/custom-orders?status=Rejected [32m200[0m 5.807 ms - 65[0m
+2026-03-13 11:04:11 [info]: [0mGET /api/custom-orders?status=Approved [32m200[0m 5.804 ms - 65[0m
+2026-03-13 11:04:12 [info]: [0mGET /api/custom-orders?status=Pending [32m200[0m 6.482 ms - 65[0m
+2026-03-13 11:04:14 [info]: [0mGET /api/custom-orders [36m304[0m 5.975 ms - -[0m
+2026-03-13 11:04:16 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 7.036 ms - -[0m
+2026-03-13 11:07:26 [info]: [0mGET /api/designs?category=collection [32m200[0m 67.236 ms - 339[0m
+2026-03-13 11:07:27 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [32m200[0m 24.541 ms - 237727[0m
+2026-03-13 11:08:52 [info]: [0mGET /api/designs?category=gallery [36m304[0m 2.909 ms - -[0m
+2026-03-13 11:08:56 [info]: [0mGET /api/admin/me [36m304[0m 3.804 ms - -[0m
+2026-03-13 11:08:56 [info]: [0mGET /api/designs [36m304[0m 2.527 ms - -[0m
+2026-03-13 11:08:56 [info]: [0mGET /api/inquiries [36m304[0m 9.075 ms - -[0m
+2026-03-13 11:08:56 [info]: [0mGET /api/custom-orders [36m304[0m 52.025 ms - -[0m
+2026-03-13 11:09:02 [info]: [0mGET /api/designs [36m304[0m 2.802 ms - -[0m
+2026-03-13 11:09:02 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [32m200[0m 2.322 ms - 237727[0m
+2026-03-13 11:09:05 [info]: [0mGET /api/designs?category=gallery [32m200[0m 64.562 ms - 36[0m
+2026-03-13 11:09:07 [info]: [0mGET /api/designs?category=new_arrival [32m200[0m 4.218 ms - 36[0m
+2026-03-13 11:09:09 [info]: [0mGET /api/designs?category=collection [32m200[0m 2.405 ms - 339[0m
+2026-03-13 11:09:12 [info]: [0mGET /api/admin/me [36m304[0m 3.164 ms - -[0m
+2026-03-13 11:09:12 [info]: [0mGET /api/designs [36m304[0m 2.155 ms - -[0m
+2026-03-13 11:09:12 [info]: [0mGET /api/custom-orders [36m304[0m 46.390 ms - -[0m
+2026-03-13 11:09:12 [info]: [0mGET /api/inquiries [36m304[0m 48.906 ms - -[0m
+2026-03-13 11:09:25 [info]: [0mGET /api/inquiries [36m304[0m 5.274 ms - -[0m
+2026-03-13 11:09:26 [info]: [0mPATCH /api/inquiries/69b3eebd42210e25786f39c7/read [32m200[0m 145.386 ms - 270[0m
+2026-03-13 11:09:26 [info]: [0mGET /api/inquiries [32m200[0m 5.608 ms - 301[0m
+2026-03-13 11:10:02 [info]: [0mGET /api/admin/me [36m304[0m 2.663 ms - -[0m
+2026-03-13 11:10:02 [info]: [0mGET /api/designs [36m304[0m 3.223 ms - -[0m
+2026-03-13 11:10:02 [info]: [0mGET /api/inquiries [36m304[0m 8.567 ms - -[0m
+2026-03-13 11:10:02 [info]: [0mGET /api/custom-orders [36m304[0m 33.903 ms - -[0m
+2026-03-13 11:10:37 [info]: Admin login: admin from ::1
+2026-03-13 11:10:37 [info]: [0mPOST /api/admin/login [32m200[0m 699.176 ms - 307[0m
+2026-03-13 11:10:37 [info]: [0mGET /api/admin/me [36m304[0m 2.348 ms - -[0m
+2026-03-13 11:10:37 [info]: [0mGET /api/custom-orders [36m304[0m 8.296 ms - -[0m
+2026-03-13 11:10:37 [info]: [0mGET /api/designs [36m304[0m 18.671 ms - -[0m
+2026-03-13 11:10:37 [info]: [0mGET /api/inquiries [36m304[0m 15.777 ms - -[0m
+2026-03-13 11:10:48 [info]: [0mGET /api/inquiries [36m304[0m 4.997 ms - -[0m
+2026-03-13 11:11:45 [info]: [0mDELETE /api/inquiries/69b3eebd42210e25786f39c7 [32m200[0m 64.364 ms - 44[0m
+2026-03-13 11:11:45 [info]: [0mGET /api/inquiries [32m200[0m 4.330 ms - 55[0m
+2026-03-13 11:11:47 [info]: [0mGET /api/admin/me [36m304[0m 4.049 ms - -[0m
+2026-03-13 11:11:47 [info]: [0mGET /api/designs [36m304[0m 2.717 ms - -[0m
+2026-03-13 11:11:47 [info]: [0mGET /api/custom-orders [36m304[0m 6.390 ms - -[0m
+2026-03-13 11:11:47 [info]: [0mGET /api/inquiries [36m304[0m 19.204 ms - -[0m
+2026-03-13 11:12:10 [info]: [0mGET /api/custom-orders/track?email=example%40gmail.com [32m200[0m 28.891 ms - 36[0m
+2026-03-13 11:12:17 [info]: [0mGET /api/custom-orders/track?email=example%40gmail.com [36m304[0m 2.432 ms - -[0m
+2026-03-13 11:12:18 [info]: [0mGET /api/custom-orders/track?email=example%40gmail.com [36m304[0m 2.361 ms - -[0m
+2026-03-13 11:12:19 [info]: [0mGET /api/custom-orders/track?email=example%40gmail.com [36m304[0m 1.934 ms - -[0m
+2026-03-13 11:12:19 [info]: [0mGET /api/custom-orders/track?email=example%40gmail.com [36m304[0m 2.015 ms - -[0m
+2026-03-13 11:12:34 [info]: [0mGET /api/designs [36m304[0m 2.988 ms - -[0m
+2026-03-13 11:12:37 [info]: [0mGET /api/designs?category=collection [36m304[0m 1.927 ms - -[0m
+2026-03-13 11:12:40 [info]: [0mGET /api/designs?category=new_arrival [36m304[0m 2.680 ms - -[0m
+2026-03-13 11:12:56 [info]: [0mGET /api/designs?category=new_arrival [36m304[0m 1.990 ms - -[0m
+2026-03-13 11:21:39 [info]: [0mGET /api/admin/me [36m304[0m 3.368 ms - -[0m
+2026-03-13 11:21:39 [info]: [0mGET /api/designs [36m304[0m 2.523 ms - -[0m
+2026-03-13 11:21:39 [info]: [0mGET /api/custom-orders [36m304[0m 24.207 ms - -[0m
+2026-03-13 11:21:39 [info]: [0mGET /api/inquiries [36m304[0m 26.503 ms - -[0m
+2026-03-13 11:21:48 [info]: [0mGET /api/designs [36m304[0m 2.189 ms - -[0m
+2026-03-13 11:21:48 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [36m304[0m 17.078 ms - -[0m
+2026-03-13 11:22:02 [info]: [0mGET /api/admin/me [36m304[0m 2.688 ms - -[0m
+2026-03-13 11:22:02 [info]: [0mGET /api/designs [36m304[0m 2.226 ms - -[0m
+2026-03-13 11:22:02 [info]: [0mGET /api/custom-orders [36m304[0m 8.124 ms - -[0m
+2026-03-13 11:22:02 [info]: [0mGET /api/inquiries [36m304[0m 8.081 ms - -[0m
+2026-03-13 11:22:10 [info]: [0mGET /api/designs [36m304[0m 2.030 ms - -[0m
+2026-03-13 11:28:41 [info]: [0mPOST /api/designs [32m201[0m 88.969 ms - 333[0m
+2026-03-13 11:28:41 [info]: [0mGET /api/designs [32m200[0m 157.454 ms - 649[0m
+2026-03-13 11:28:41 [info]: [0mGET /uploads/designs/design-1773401321065-802719045.jpg [32m200[0m 1.707 ms - 58055[0m
+2026-03-13 11:29:08 [info]: [0mGET /api/designs?category=new_arrival [32m200[0m 2.784 ms - 345[0m
+2026-03-13 11:29:08 [info]: [0mGET /uploads/designs/design-1773401321065-802719045.jpg [32m200[0m 1.025 ms - 58055[0m
+2026-03-13 11:29:14 [info]: [0mGET /api/designs?category=collection [36m304[0m 2.133 ms - -[0m
+2026-03-13 11:29:17 [info]: [0mGET /api/designs?category=new_arrival [36m304[0m 2.304 ms - -[0m
+2026-03-13 11:29:23 [info]: [0mGET /api/designs?category=collection [36m304[0m 3.091 ms - -[0m
+2026-03-13 11:29:42 [info]: [0mGET /api/designs?category=gallery [36m304[0m 2.440 ms - -[0m
+2026-03-13 11:29:47 [info]: [0mGET /api/designs?category=gallery [36m304[0m 3.603 ms - -[0m
+2026-03-13 11:30:49 [info]: [0mPOST /api/designs [32m201[0m 13.736 ms - 332[0m
+2026-03-13 11:30:49 [info]: [0mGET /api/designs?category=gallery [32m200[0m 2.913 ms - 344[0m
+2026-03-13 11:30:50 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [32m200[0m 2.194 ms - 46236[0m
+2026-03-13 11:30:56 [info]: [0mGET /api/designs?category=gallery [32m200[0m 4.402 ms - 344[0m
+2026-03-13 11:30:56 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [32m200[0m 0.997 ms - 46236[0m
+2026-03-13 11:31:54 [info]: [0mGET /api/custom-orders/track?email=ezekielbless100%40gmail.com [32m200[0m 2.476 ms - 36[0m
+2026-03-13 11:31:56 [info]: [0mGET /api/custom-orders/track?email=ezekielbless100%40gmail.com [36m304[0m 5.627 ms - -[0m
+2026-03-13 11:32:01 [info]: [0mGET /api/custom-orders/track?email=ezekielbless100%40gmail.com [36m304[0m 2.548 ms - -[0m
+2026-03-13 11:32:36 [info]: [0mGET /api/designs?category=collection [36m304[0m 108.521 ms - -[0m
+2026-03-13 11:32:43 [info]: [0mGET /api/designs?category=gallery [36m304[0m 3.119 ms - -[0m
+2026-03-13 11:36:11 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 11:36:11 [info]: [0mPOST /api/custom-orders [31m500[0m 33.179 ms - -[0m
+2026-03-13 11:43:54 [info]: ✅ MongoDB connected: localhost
+2026-03-13 11:43:54 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-13 11:43:54 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-13 11:56:40 [info]: [0mGET /api/admin/me [32m200[0m 22.976 ms - 195[0m
+2026-03-13 11:56:40 [info]: [0mGET /api/designs [32m200[0m 9.362 ms - 958[0m
+2026-03-13 11:56:40 [info]: [0mGET /api/custom-orders [32m200[0m 19.421 ms - 65[0m
+2026-03-13 11:56:40 [info]: [0mGET /api/inquiries [32m200[0m 19.059 ms - 55[0m
+2026-03-13 11:58:35 [info]: [0mGET /api/designs?category=gallery [32m200[0m 3.097 ms - 344[0m
+2026-03-13 11:58:36 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [32m200[0m 8.689 ms - 46236[0m
+2026-03-13 11:58:58 [info]: [0mGET /api/designs?category=gallery [36m304[0m 4.310 ms - -[0m
+2026-03-13 12:00:36 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:00:36 [info]: [0mPOST /api/custom-orders [31m500[0m 10.672 ms - -[0m
+2026-03-13 12:00:57 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:00:57 [info]: [0mPOST /api/custom-orders [31m500[0m 4.516 ms - -[0m
+2026-03-13 12:01:15 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:01:15 [info]: [0mPOST /api/custom-orders [31m500[0m 8.761 ms - -[0m
+2026-03-13 12:01:24 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:01:24 [info]: [0mPOST /api/custom-orders [31m500[0m 4.801 ms - -[0m
+2026-03-13 12:03:33 [info]: ✅ MongoDB connected: localhost
+2026-03-13 12:03:33 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-13 12:03:33 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-13 12:07:00 [info]: SIGINT – shutting down…
+2026-03-13 12:07:11 [info]: ✅ MongoDB connected: localhost
+2026-03-13 12:07:11 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-13 12:07:11 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-13 12:08:35 [info]: [0mGET /api/designs?category=gallery [32m200[0m 17.988 ms - 344[0m
+2026-03-13 12:14:04 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [32m200[0m 5.905 ms - 46236[0m
+2026-03-13 12:14:14 [info]: [0mGET /api/designs?category=gallery [36m304[0m 4.493 ms - -[0m
+2026-03-13 12:21:14 [info]: [0mPOST /api/custom-orders [32m201[0m 263.460 ms - 155[0m
+2026-03-13 12:21:15 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-4854b66e3f8sm201563475e9.14 - gsmtp
+2026-03-13 12:22:16 [info]: [0mGET /api/inquiries [36m304[0m 51.298 ms - -[0m
+2026-03-13 12:22:18 [info]: [0mGET /api/admin/me [36m304[0m 5.221 ms - -[0m
+2026-03-13 12:22:18 [info]: [0mGET /api/designs [36m304[0m 3.960 ms - -[0m
+2026-03-13 12:22:18 [info]: [0mGET /api/inquiries [36m304[0m 25.531 ms - -[0m
+2026-03-13 12:22:18 [info]: [0mGET /api/custom-orders [32m200[0m 87.021 ms - 791[0m
+2026-03-13 12:22:28 [info]: [0mGET /api/designs [36m304[0m 4.674 ms - -[0m
+2026-03-13 12:22:28 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [32m200[0m 3.922 ms - 46236[0m
+2026-03-13 12:22:28 [info]: [0mGET /uploads/designs/design-1773401321065-802719045.jpg [32m200[0m 17.291 ms - 58055[0m
+2026-03-13 12:22:28 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [32m200[0m 22.514 ms - 237727[0m
+2026-03-13 12:22:32 [info]: [0mGET /api/admin/me [36m304[0m 4.507 ms - -[0m
+2026-03-13 12:22:33 [info]: [0mGET /api/designs [36m304[0m 3.452 ms - -[0m
+2026-03-13 12:22:33 [info]: [0mGET /api/custom-orders [36m304[0m 13.323 ms - -[0m
+2026-03-13 12:22:33 [info]: [0mGET /api/inquiries [36m304[0m 46.369 ms - -[0m
+2026-03-13 12:22:40 [info]: [0mGET /api/custom-orders [36m304[0m 7.558 ms - -[0m
+2026-03-13 12:22:51 [info]: [0mGET /api/custom-orders?status=Pending [32m200[0m 243.942 ms - 791[0m
+2026-03-13 12:22:55 [info]: [0mGET /api/custom-orders?status=Approved [32m200[0m 20.300 ms - 65[0m
+2026-03-13 12:22:57 [info]: [0mGET /api/custom-orders?status=In%20Progress [32m200[0m 6.493 ms - 65[0m
+2026-03-13 12:22:58 [info]: [0mGET /api/custom-orders?status=Completed [32m200[0m 20.113 ms - 65[0m
+2026-03-13 12:22:59 [info]: [0mGET /api/custom-orders?status=Rejected [32m200[0m 6.797 ms - 65[0m
+2026-03-13 12:23:01 [info]: [0mGET /api/custom-orders [36m304[0m 70.309 ms - -[0m
+2026-03-13 12:23:10 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 10.278 ms - -[0m
+2026-03-13 12:23:36 [info]: [0mGET /api/admin/me [36m304[0m 3.488 ms - -[0m
+2026-03-13 12:23:36 [info]: [0mGET /api/designs [36m304[0m 3.277 ms - -[0m
+2026-03-13 12:23:36 [info]: [0mGET /api/inquiries [36m304[0m 11.268 ms - -[0m
+2026-03-13 12:23:36 [info]: [0mGET /api/custom-orders [36m304[0m 35.722 ms - -[0m
+2026-03-13 12:23:39 [info]: [0mGET /api/custom-orders/track?orderId=69b4013ae50267255da5afbc [32m200[0m 5.077 ms - 754[0m
+2026-03-13 12:24:01 [info]: [0mGET /api/custom-orders [36m304[0m 16.408 ms - -[0m
+2026-03-13 12:24:03 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 8.346 ms - -[0m
+2026-03-13 12:24:52 [info]: [0mGET /api/admin/me [36m304[0m 3.375 ms - -[0m
+2026-03-13 12:24:52 [info]: [0mGET /api/designs [36m304[0m 2.737 ms - -[0m
+2026-03-13 12:24:52 [info]: [0mGET /api/inquiries [36m304[0m 5.456 ms - -[0m
+2026-03-13 12:24:52 [info]: [0mGET /api/custom-orders [36m304[0m 53.416 ms - -[0m
+2026-03-13 12:24:55 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 34.742 ms - -[0m
+2026-03-13 12:25:34 [info]: [0mGET /api/admin/me [36m304[0m 2.519 ms - -[0m
+2026-03-13 12:25:34 [info]: [0mGET /api/designs [36m304[0m 2.184 ms - -[0m
+2026-03-13 12:25:34 [info]: [0mGET /api/inquiries [36m304[0m 11.051 ms - -[0m
+2026-03-13 12:25:34 [info]: [0mGET /api/custom-orders [36m304[0m 16.934 ms - -[0m
+2026-03-13 12:27:10 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 16.773 ms - -[0m
+2026-03-13 12:33:22 [info]: [0mGET /api/admin/me [36m304[0m 2.932 ms - -[0m
+2026-03-13 12:33:22 [info]: [0mGET /api/designs [36m304[0m 162.851 ms - -[0m
+2026-03-13 12:33:22 [info]: [0mGET /api/inquiries [36m304[0m 233.639 ms - -[0m
+2026-03-13 12:33:22 [info]: [0mGET /api/custom-orders [36m304[0m 245.029 ms - -[0m
+2026-03-13 12:33:27 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 6.927 ms - -[0m
+2026-03-13 12:34:34 [info]: [0mPATCH /api/custom-orders/69b4013ae50267255da5afbc/status [32m200[0m 61.175 ms - 802[0m
+2026-03-13 12:34:34 [info]: [0mGET /api/custom-orders?status=Pending [32m200[0m 6.106 ms - 65[0m
+2026-03-13 12:34:35 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe1affe9sm16954313f8f.15 - gsmtp
+2026-03-13 12:38:41 [info]: [0mGET /api/admin/me [36m304[0m 3.143 ms - -[0m
+2026-03-13 12:38:41 [info]: [0mGET /api/designs [36m304[0m 3.160 ms - -[0m
+2026-03-13 12:38:41 [info]: [0mGET /api/custom-orders [32m200[0m 55.864 ms - 863[0m
+2026-03-13 12:38:41 [info]: [0mGET /api/inquiries [36m304[0m 10.064 ms - -[0m
+2026-03-13 12:38:49 [info]: [0mGET /api/custom-orders [36m304[0m 6.977 ms - -[0m
+2026-03-13 12:39:09 [info]: [0mGET /api/designs?category=gallery [36m304[0m 2.524 ms - -[0m
+2026-03-13 12:39:11 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [36m304[0m 13.113 ms - -[0m
+2026-03-13 12:39:47 [info]: [0mGET /api/custom-orders/track?email=ezekielbless100%40gmail.com [32m200[0m 5.548 ms - 826[0m
+2026-03-13 12:40:21 [info]: [0mPATCH /api/custom-orders/69b4013ae50267255da5afbc/status [32m200[0m 57.199 ms - 808[0m
+2026-03-13 12:40:21 [info]: [0mGET /api/custom-orders [32m200[0m 6.989 ms - 866[0m
+2026-03-13 12:40:22 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe20b899sm17584131f8f.23 - gsmtp
+2026-03-13 12:40:41 [info]: [0mGET /api/admin/me [36m304[0m 2.792 ms - -[0m
+2026-03-13 12:40:41 [info]: [0mGET /api/designs [36m304[0m 3.387 ms - -[0m
+2026-03-13 12:40:41 [info]: [0mGET /api/custom-orders [36m304[0m 22.851 ms - -[0m
+2026-03-13 12:40:41 [info]: [0mGET /api/inquiries [36m304[0m 29.562 ms - -[0m
+2026-03-13 12:40:45 [info]: [0mGET /api/custom-orders [36m304[0m 7.446 ms - -[0m
+2026-03-13 12:41:04 [info]: [0mPATCH /api/custom-orders/69b4013ae50267255da5afbc/status [32m200[0m 10.212 ms - 808[0m
+2026-03-13 12:41:05 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-48541b6f708sm444254935e9.11 - gsmtp
+2026-03-13 12:41:05 [info]: [0mGET /api/custom-orders [32m200[0m 806.570 ms - 866[0m
+2026-03-13 12:48:54 [info]: [0mGET /api/designs?category=gallery [36m304[0m 3.286 ms - -[0m
+2026-03-13 12:48:54 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [36m304[0m 0.665 ms - -[0m
+2026-03-13 12:49:04 [info]: [0mGET /api/custom-orders/track?email=ezekielbless100%40gmail.com [32m200[0m 5.000 ms - 829[0m
+2026-03-13 12:49:23 [info]: [0mPATCH /api/custom-orders/69b4013ae50267255da5afbc/status [32m200[0m 10.220 ms - 804[0m
+2026-03-13 12:49:23 [info]: [0mGET /api/custom-orders [32m200[0m 7.905 ms - 864[0m
+2026-03-13 12:49:24 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe19aec5sm17144532f8f.4 - gsmtp
+2026-03-13 12:50:36 [info]: [0mGET /api/designs?category=gallery [36m304[0m 3.275 ms - -[0m
+2026-03-13 12:50:36 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [36m304[0m 0.836 ms - -[0m
+2026-03-13 12:50:44 [info]: [0mGET /api/custom-orders/track?email=ezekielbless100%40gmail.com [32m200[0m 4.934 ms - 827[0m
+2026-03-13 12:52:31 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 5.921 ms - -[0m
+2026-03-13 12:52:32 [info]: [0mGET /api/custom-orders?status=Approved [36m304[0m 9.020 ms - -[0m
+2026-03-13 12:52:34 [info]: [0mGET /api/custom-orders?status=In%20Progress [36m304[0m 63.427 ms - -[0m
+2026-03-13 12:52:36 [info]: [0mGET /api/custom-orders?status=Completed [32m200[0m 7.501 ms - 864[0m
+2026-03-13 12:52:38 [info]: [0mGET /api/custom-orders?status=Rejected [36m304[0m 4.941 ms - -[0m
+2026-03-13 12:53:03 [info]: [0mGET /api/custom-orders?status=Pending [36m304[0m 7.697 ms - -[0m
+2026-03-13 12:53:08 [info]: [0mGET /api/custom-orders [36m304[0m 11.733 ms - -[0m
+2026-03-13 12:53:18 [info]: [0mGET /api/admin/me [36m304[0m 2.353 ms - -[0m
+2026-03-13 12:53:18 [info]: [0mGET /api/designs [36m304[0m 2.576 ms - -[0m
+2026-03-13 12:53:18 [info]: [0mGET /api/inquiries [36m304[0m 14.261 ms - -[0m
+2026-03-13 12:53:18 [info]: [0mGET /api/custom-orders [36m304[0m 20.028 ms - -[0m
+2026-03-13 12:53:21 [info]: [0mGET /api/custom-orders [36m304[0m 20.689 ms - -[0m
+2026-03-13 12:53:23 [info]: [0mGET /api/admin/me [36m304[0m 2.346 ms - -[0m
+2026-03-13 12:53:24 [info]: [0mGET /api/designs [36m304[0m 2.927 ms - -[0m
+2026-03-13 12:53:24 [info]: [0mGET /api/inquiries [36m304[0m 8.823 ms - -[0m
+2026-03-13 12:53:24 [info]: [0mGET /api/custom-orders [36m304[0m 12.087 ms - -[0m
+2026-03-13 12:54:16 [info]: Admin login: admin from ::1
+2026-03-13 12:54:16 [info]: [0mPOST /api/admin/login [32m200[0m 750.530 ms - 307[0m
+2026-03-13 12:54:16 [info]: [0mGET /api/admin/me [36m304[0m 2.664 ms - -[0m
+2026-03-13 12:54:16 [info]: [0mGET /api/designs [36m304[0m 3.098 ms - -[0m
+2026-03-13 12:54:16 [info]: [0mGET /api/inquiries [36m304[0m 11.207 ms - -[0m
+2026-03-13 12:54:16 [info]: [0mGET /api/custom-orders [36m304[0m 17.869 ms - -[0m
+2026-03-13 12:54:39 [info]: Admin login: admin from ::1
+2026-03-13 12:54:39 [info]: [0mPOST /api/admin/login [32m200[0m 587.014 ms - 307[0m
+2026-03-13 12:54:39 [info]: [0mGET /api/admin/me [36m304[0m 2.342 ms - -[0m
+2026-03-13 12:54:39 [info]: [0mGET /api/designs [36m304[0m 2.780 ms - -[0m
+2026-03-13 12:54:39 [info]: [0mGET /api/inquiries [36m304[0m 9.834 ms - -[0m
+2026-03-13 12:54:39 [info]: [0mGET /api/custom-orders [36m304[0m 14.778 ms - -[0m
+2026-03-13 12:57:00 [info]: Admin login: admin from ::1
+2026-03-13 12:57:00 [info]: [0mPOST /api/admin/login [32m200[0m 621.161 ms - 307[0m
+2026-03-13 12:57:00 [info]: [0mGET /api/admin/me [36m304[0m 2.374 ms - -[0m
+2026-03-13 12:57:00 [info]: [0mGET /api/designs [36m304[0m 3.237 ms - -[0m
+2026-03-13 12:57:00 [info]: [0mGET /api/inquiries [36m304[0m 11.051 ms - -[0m
+2026-03-13 12:57:00 [info]: [0mGET /api/custom-orders [36m304[0m 14.677 ms - -[0m
+2026-03-13 13:00:45 [info]: Admin login: admin from ::1
+2026-03-13 13:00:45 [info]: [0mPOST /api/admin/login [32m200[0m 590.399 ms - 307[0m
+2026-03-13 13:00:45 [info]: [0mGET /api/admin/me [36m304[0m 2.775 ms - -[0m
+2026-03-13 13:00:45 [info]: [0mGET /api/designs [36m304[0m 2.926 ms - -[0m
+2026-03-13 13:00:45 [info]: [0mGET /api/inquiries [36m304[0m 9.734 ms - -[0m
+2026-03-13 13:00:45 [info]: [0mGET /api/custom-orders [36m304[0m 14.412 ms - -[0m
+2026-03-13 13:20:37 [info]: [0mGET /api/admin/me [36m304[0m 4.439 ms - -[0m
+2026-03-13 13:20:37 [info]: [0mGET /api/designs [36m304[0m 2.501 ms - -[0m
+2026-03-13 13:20:37 [info]: [0mGET /api/inquiries [36m304[0m 34.289 ms - -[0m
+2026-03-13 13:20:37 [info]: [0mGET /api/custom-orders [36m304[0m 39.418 ms - -[0m
+2026-03-13 13:21:26 [info]: Admin admin changed password
+2026-03-13 13:21:26 [info]: [0mPOST /api/admin/change-password [32m200[0m 1666.810 ms - 59[0m
+2026-03-13 13:21:50 [info]: Admin login: admin from ::1
+2026-03-13 13:21:50 [info]: [0mPOST /api/admin/login [32m200[0m 756.376 ms - 307[0m
+2026-03-13 13:21:50 [info]: [0mGET /api/admin/me [32m200[0m 2.498 ms - 195[0m
+2026-03-13 13:21:50 [info]: [0mGET /api/designs [36m304[0m 2.682 ms - -[0m
+2026-03-13 13:21:50 [info]: [0mGET /api/inquiries [36m304[0m 8.129 ms - -[0m
+2026-03-13 13:21:50 [info]: [0mGET /api/custom-orders [36m304[0m 12.127 ms - -[0m
+2026-03-13 13:22:18 [info]: [0mGET /api/inquiries [36m304[0m 5.601 ms - -[0m
+2026-03-13 13:22:21 [info]: [0mGET /api/admin/me [36m304[0m 2.809 ms - -[0m
+2026-03-13 13:22:21 [info]: [0mGET /api/designs [36m304[0m 2.748 ms - -[0m
+2026-03-13 13:22:21 [info]: [0mGET /api/inquiries [36m304[0m 9.542 ms - -[0m
+2026-03-13 13:22:21 [info]: [0mGET /api/custom-orders [36m304[0m 13.249 ms - -[0m
+2026-03-13 13:22:25 [info]: [0mGET /api/designs [36m304[0m 2.540 ms - -[0m
+2026-03-13 13:22:25 [info]: [0mGET /uploads/designs/design-1773401449628-155534330.jpg [36m304[0m 5.011 ms - -[0m
+2026-03-13 13:22:25 [info]: [0mGET /uploads/designs/design-1773401321065-802719045.jpg [36m304[0m 16.027 ms - -[0m
+2026-03-13 13:22:25 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [36m304[0m 16.087 ms - -[0m
+2026-03-13 13:27:12 [info]: [0mGET /api/admin/me [36m304[0m 3.695 ms - -[0m
+2026-03-13 13:27:12 [info]: [0mGET /api/designs [36m304[0m 2.913 ms - -[0m
+2026-03-13 13:27:12 [info]: [0mGET /api/inquiries [36m304[0m 8.538 ms - -[0m
+2026-03-13 13:27:12 [info]: [0mGET /api/custom-orders [36m304[0m 11.838 ms - -[0m
+2026-03-13 13:28:54 [info]: SIGINT – shutting down…

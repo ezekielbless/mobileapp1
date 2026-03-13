@@ -1,0 +1,182 @@
+2026-03-05 09:59:48 [info]: ✅ MongoDB connected: localhost
+2026-03-05 09:59:48 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-05 09:59:48 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-05 10:17:46 [info]: ✅ MongoDB connected: localhost
+2026-03-05 10:22:36 [warn]: Failed login: "admin" from ::1
+2026-03-05 10:22:37 [info]: [0mPOST /api/admin/login [33m401[0m 367.007 ms - 59[0m
+2026-03-05 10:23:22 [warn]: Failed login: "admin" from ::1
+2026-03-05 10:23:22 [info]: [0mPOST /api/admin/login [33m401[0m 5.841 ms - 59[0m
+2026-03-05 10:49:58 [info]: ✅ MongoDB connected: localhost
+2026-03-05 10:49:58 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-05 10:49:58 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-05 10:53:30 [warn]: Failed login: "admin" from ::1
+2026-03-05 10:53:30 [info]: [0mPOST /api/admin/login [33m401[0m 30.001 ms - 59[0m
+2026-03-05 10:54:48 [info]: [0mPOST /api/admin/seed [32m201[0m 805.885 ms - 153[0m
+2026-03-05 10:55:32 [info]: Admin login: admin from ::1
+2026-03-05 10:55:32 [info]: [0mPOST /api/admin/login [32m200[0m 782.189 ms - 307[0m
+2026-03-05 10:55:33 [info]: [0mGET /api/admin/me [32m200[0m 61.391 ms - 195[0m
+2026-03-05 10:55:33 [info]: [0mGET /api/designs [32m200[0m 53.826 ms - 36[0m
+2026-03-05 10:55:33 [info]: [0mGET /api/custom-orders [32m200[0m 465.435 ms - 65[0m
+2026-03-05 10:55:33 [info]: [0mGET /api/inquiries [32m200[0m 465.672 ms - 55[0m
+2026-03-05 10:57:05 [info]: [0mPOST /api/admin/change-password [33m401[0m 670.132 ms - 60[0m
+2026-03-05 10:57:21 [info]: Admin login: admin from ::1
+2026-03-05 10:57:21 [info]: [0mPOST /api/admin/login [32m200[0m 641.410 ms - 307[0m
+2026-03-05 10:57:21 [info]: [0mGET /api/admin/me [36m304[0m 3.449 ms - -[0m
+2026-03-05 10:57:21 [info]: [0mGET /api/designs [36m304[0m 3.098 ms - -[0m
+2026-03-05 10:57:21 [info]: [0mGET /api/custom-orders [36m304[0m 11.872 ms - -[0m
+2026-03-05 10:57:21 [info]: [0mGET /api/inquiries [36m304[0m 11.436 ms - -[0m
+2026-03-05 10:57:28 [info]: [0mGET /api/designs [36m304[0m 2.451 ms - -[0m
+2026-03-05 10:57:34 [info]: [0mGET /api/designs?category=collection [32m200[0m 5.539 ms - 36[0m
+2026-03-05 10:57:36 [info]: [0mGET /api/designs?category=new_arrival [32m200[0m 8.339 ms - 36[0m
+2026-03-05 10:57:37 [info]: [0mGET /api/designs?category=gallery [32m200[0m 5.779 ms - 36[0m
+2026-03-05 10:57:40 [info]: [0mGET /api/admin/me [36m304[0m 4.723 ms - -[0m
+2026-03-05 10:57:40 [info]: [0mGET /api/designs [36m304[0m 2.850 ms - -[0m
+2026-03-05 10:57:40 [info]: [0mGET /api/custom-orders [36m304[0m 17.839 ms - -[0m
+2026-03-05 10:57:40 [info]: [0mGET /api/inquiries [36m304[0m 17.220 ms - -[0m
+2026-03-05 10:57:44 [info]: [0mGET /api/custom-orders [36m304[0m 6.038 ms - -[0m
+2026-03-05 10:57:47 [info]: [0mGET /api/custom-orders?status=Pending [32m200[0m 28.270 ms - 65[0m
+2026-03-05 10:57:49 [info]: [0mGET /api/custom-orders?status=Approved [32m200[0m 11.062 ms - 65[0m
+2026-03-05 10:57:50 [info]: [0mGET /api/custom-orders?status=In%20Progress [32m200[0m 8.858 ms - 65[0m
+2026-03-05 10:57:51 [info]: [0mGET /api/custom-orders?status=Completed [32m200[0m 11.089 ms - 65[0m
+2026-03-05 10:57:52 [info]: [0mGET /api/custom-orders?status=Rejected [32m200[0m 6.373 ms - 65[0m
+2026-03-05 10:57:54 [info]: [0mGET /api/admin/me [36m304[0m 4.949 ms - -[0m
+2026-03-05 10:57:55 [info]: [0mGET /api/designs [36m304[0m 3.129 ms - -[0m
+2026-03-05 10:57:55 [info]: [0mGET /api/custom-orders [36m304[0m 14.583 ms - -[0m
+2026-03-05 10:57:55 [info]: [0mGET /api/inquiries [36m304[0m 13.670 ms - -[0m
+2026-03-05 10:57:58 [info]: [0mGET /api/inquiries [36m304[0m 6.004 ms - -[0m
+2026-03-05 10:58:01 [info]: [0mGET /api/admin/me [36m304[0m 4.770 ms - -[0m
+2026-03-05 10:58:01 [info]: [0mGET /api/designs [36m304[0m 3.723 ms - -[0m
+2026-03-05 10:58:01 [info]: [0mGET /api/custom-orders [36m304[0m 14.472 ms - -[0m
+2026-03-05 10:58:01 [info]: [0mGET /api/inquiries [36m304[0m 12.529 ms - -[0m
+2026-03-05 10:58:06 [info]: [0mGET /api/designs [36m304[0m 3.635 ms - -[0m
+2026-03-05 10:58:12 [info]: [0mGET /api/designs?category=collection [36m304[0m 6.635 ms - -[0m
+2026-03-05 11:01:31 [info]: [0mGET /api/admin/me [36m304[0m 2.952 ms - -[0m
+2026-03-05 11:01:31 [info]: [0mGET /api/designs [36m304[0m 2.388 ms - -[0m
+2026-03-05 11:01:31 [info]: [0mGET /api/custom-orders [36m304[0m 9.352 ms - -[0m
+2026-03-05 11:01:31 [info]: [0mGET /api/inquiries [36m304[0m 9.280 ms - -[0m
+2026-03-05 11:17:02 [info]: [0mGET /api/admin/me [36m304[0m 3.126 ms - -[0m
+2026-03-05 11:17:02 [info]: [0mGET /api/designs [36m304[0m 2.634 ms - -[0m
+2026-03-05 11:17:03 [info]: [0mGET /api/custom-orders [36m304[0m 9.842 ms - -[0m
+2026-03-05 11:17:03 [info]: [0mGET /api/inquiries [36m304[0m 9.856 ms - -[0m
+2026-03-05 11:17:09 [info]: [0mGET /api/designs [36m304[0m 2.469 ms - -[0m
+2026-03-05 11:23:31 [info]: [0mGET /api/admin/me [36m304[0m 5.637 ms - -[0m
+2026-03-05 11:23:32 [info]: [0mGET /api/designs [36m304[0m 3.186 ms - -[0m
+2026-03-05 11:23:32 [info]: [0mGET /api/custom-orders [36m304[0m 14.368 ms - -[0m
+2026-03-05 11:23:32 [info]: [0mGET /api/inquiries [36m304[0m 14.799 ms - -[0m
+2026-03-05 11:27:09 [info]: Admin login: admin from ::1
+2026-03-05 11:27:09 [info]: [0mPOST /api/admin/login [32m200[0m 615.294 ms - 307[0m
+2026-03-05 11:27:09 [info]: [0mGET /api/admin/me [36m304[0m 3.097 ms - -[0m
+2026-03-05 11:27:09 [info]: [0mGET /api/designs [36m304[0m 3.436 ms - -[0m
+2026-03-05 11:27:09 [info]: [0mGET /api/custom-orders [36m304[0m 13.819 ms - -[0m
+2026-03-05 11:27:09 [info]: [0mGET /api/inquiries [36m304[0m 8.064 ms - -[0m
+2026-03-05 11:27:13 [info]: [0mGET /api/designs [36m304[0m 2.776 ms - -[0m
+2026-03-05 11:38:32 [info]: Admin login: admin from ::1
+2026-03-05 11:38:32 [info]: [0mPOST /api/admin/login [32m200[0m 636.832 ms - 307[0m
+2026-03-05 11:38:33 [info]: [0mGET /api/admin/me [32m200[0m 3.201 ms - 195[0m
+2026-03-05 11:38:33 [info]: [0mGET /api/designs [32m200[0m 2.501 ms - 36[0m
+2026-03-05 11:38:33 [info]: [0mGET /api/custom-orders [32m200[0m 9.838 ms - 65[0m
+2026-03-05 11:38:33 [info]: [0mGET /api/inquiries [32m200[0m 6.821 ms - 55[0m
+2026-03-05 11:38:43 [info]: [0mGET /api/designs [36m304[0m 2.459 ms - -[0m
+2026-03-05 11:40:25 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:40:26 [info]: [0mPOST /api/designs [31m500[0m 73.273 ms - -[0m
+2026-03-05 11:40:56 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:40:56 [info]: [0mPOST /api/designs [31m500[0m 4.612 ms - -[0m
+2026-03-05 11:41:04 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:41:04 [info]: [0mPOST /api/designs [31m500[0m 30.258 ms - -[0m
+2026-03-05 11:45:08 [info]: Admin login: admin from ::1
+2026-03-05 11:45:08 [info]: [0mPOST /api/admin/login [32m200[0m 671.557 ms - 307[0m
+2026-03-05 11:45:09 [info]: [0mGET /api/admin/me [32m200[0m 37.524 ms - 195[0m
+2026-03-05 11:45:09 [info]: [0mGET /api/designs [32m200[0m 3.044 ms - 36[0m
+2026-03-05 11:45:09 [info]: [0mGET /api/inquiries [32m200[0m 30.690 ms - 55[0m
+2026-03-05 11:45:09 [info]: [0mGET /api/custom-orders [32m200[0m 258.323 ms - 65[0m
+2026-03-05 11:45:14 [info]: [0mGET /api/designs [36m304[0m 3.485 ms - -[0m
+2026-03-05 11:46:00 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:46:00 [info]: [0mPOST /api/designs [31m500[0m 4.577 ms - -[0m
+2026-03-05 11:46:08 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:46:08 [info]: [0mPOST /api/designs [31m500[0m 4.050 ms - -[0m
+2026-03-05 11:46:36 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:46:36 [info]: [0mPOST /api/designs [31m500[0m 52.156 ms - -[0m
+2026-03-05 11:47:20 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:47:20 [info]: [0mPOST /api/designs [31m500[0m 4.440 ms - -[0m
+2026-03-05 11:47:41 [error]: POST /api/designs 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\fashionhub\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-05 11:47:41 [info]: [0mPOST /api/designs [31m500[0m 4.229 ms - -[0m

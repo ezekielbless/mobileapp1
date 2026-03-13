@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\LEGENDARY\\Desktop\\Richmond\\backend\\logs\\.ca1c627b72ab585823ed1e69f4ff268e632422f9-audit.json",
+    "files": [
+        {
+            "date": 1773322727571,
+            "name": "C:\\Users\\LEGENDARY\\Desktop\\Richmond\\backend\\logs\\error-2026-03-12.log",
+            "hash": "085022ff89a237ecb53e05a653932fc39f8650e40a5a25d88238014102dd3e19"
+        },
+        {
+            "date": 1773398926939,
+            "name": "C:\\Users\\LEGENDARY\\Desktop\\Richmond\\backend\\logs\\error-2026-03-13.log",
+            "hash": "c369613e90b7f5b5d44a0a6e630f272ace6ef14a17512568c0a68d18d681c771"
+        }
+    ],
+    "hashType": "sha256"
+}

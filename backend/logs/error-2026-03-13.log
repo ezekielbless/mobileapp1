@@ -1,0 +1,67 @@
+2026-03-13 11:02:25 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe19abbasm15273343f8f.6 - gsmtp
+2026-03-13 11:36:11 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:248:10)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:00:36 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:00:57 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:01:15 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:01:24 [error]: POST /api/custom-orders 500: Error: Only image files are allowed: jpeg, jpg, png, webp
+    at imageFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\config\storage.js:28:8)
+    at wrappedFileFilter (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\index.js:44:7)
+    at Multipart.<anonymous> (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\multer\lib\make-middleware.js:109:7)
+    at Multipart.emit (node:events:508:28)
+    at HeaderParser.cb (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:358:14)
+    at HeaderParser.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:162:20)
+    at SBMH.ssCb [as _cb] (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:394:37)
+    at feed (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:219:14)
+    at SBMH.push (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\streamsearch\lib\sbmh.js:104:16)
+    at Multipart._write (C:\Users\LEGENDARY\Desktop\Richmond\backend\node_modules\busboy\lib\types\multipart.js:567:19)
+2026-03-13 12:21:15 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-4854b66e3f8sm201563475e9.14 - gsmtp
+2026-03-13 12:34:35 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe1affe9sm16954313f8f.15 - gsmtp
+2026-03-13 12:40:22 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe20b899sm17584131f8f.23 - gsmtp
+2026-03-13 12:41:05 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-48541b6f708sm444254935e9.11 - gsmtp
+2026-03-13 12:49:24 [error]: Email send failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-439fe19aec5sm17144532f8f.4 - gsmtp

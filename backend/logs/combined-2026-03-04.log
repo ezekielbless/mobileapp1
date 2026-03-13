@@ -1,0 +1,7 @@
+2026-03-04 16:58:35 [info]: ✅ MongoDB connected: localhost
+2026-03-04 16:58:35 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-04 16:58:35 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-04 17:25:40 [info]: ✅ MongoDB connected: localhost
+2026-03-04 17:25:40 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-04 17:25:40 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-04 17:51:54 [info]: SIGINT – shutting down…

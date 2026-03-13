@@ -1,0 +1,69 @@
+2026-03-12 13:38:51 [info]: ✅ MongoDB connected: localhost
+2026-03-12 13:38:51 [info]: 🚀 FashionHub API running on port 5000 [development]
+2026-03-12 13:38:51 [info]: 📁 Images served from: http://localhost:5000/uploads/
+2026-03-12 13:44:49 [info]: [0mGET /api/admin/me [33m401[0m 752.874 ms - 55[0m
+2026-03-12 13:44:49 [info]: [0mGET /api/custom-orders [33m401[0m 1.162 ms - 55[0m
+2026-03-12 13:44:49 [info]: [0mGET /api/inquiries [33m401[0m 0.694 ms - 55[0m
+2026-03-12 13:44:50 [info]: [0mGET /api/designs [32m200[0m 365.517 ms - 36[0m
+2026-03-12 13:48:00 [info]: Admin login: admin from ::1
+2026-03-12 13:48:00 [info]: [0mPOST /api/admin/login [32m200[0m 822.444 ms - 307[0m
+2026-03-12 13:48:00 [info]: [0mGET /api/admin/me [32m200[0m 123.126 ms - 195[0m
+2026-03-12 13:48:00 [info]: [0mGET /api/designs [36m304[0m 3.731 ms - -[0m
+2026-03-12 13:48:01 [info]: [0mGET /api/custom-orders [32m200[0m 528.136 ms - 65[0m
+2026-03-12 13:48:01 [info]: [0mGET /api/inquiries [32m200[0m 531.763 ms - 55[0m
+2026-03-12 13:49:14 [info]: [0mGET /api/inquiries [36m304[0m 55.853 ms - -[0m
+2026-03-12 13:49:20 [info]: [0mGET /api/admin/me [36m304[0m 2.677 ms - -[0m
+2026-03-12 13:49:20 [info]: [0mGET /api/designs [36m304[0m 3.447 ms - -[0m
+2026-03-12 13:49:20 [info]: [0mGET /api/custom-orders [36m304[0m 9.770 ms - -[0m
+2026-03-12 13:49:20 [info]: [0mGET /api/inquiries [36m304[0m 16.411 ms - -[0m
+2026-03-12 13:49:24 [info]: [0mGET /api/custom-orders [36m304[0m 9.891 ms - -[0m
+2026-03-12 13:49:28 [info]: [0mGET /api/custom-orders?status=Pending [32m200[0m 41.305 ms - 65[0m
+2026-03-12 13:49:30 [info]: [0mGET /api/custom-orders?status=Approved [32m200[0m 5.838 ms - 65[0m
+2026-03-12 13:49:31 [info]: [0mGET /api/custom-orders?status=In%20Progress [32m200[0m 6.166 ms - 65[0m
+2026-03-12 13:49:32 [info]: [0mGET /api/custom-orders?status=Completed [32m200[0m 6.431 ms - 65[0m
+2026-03-12 13:49:33 [info]: [0mGET /api/custom-orders?status=Rejected [32m200[0m 4.831 ms - 65[0m
+2026-03-12 13:49:35 [info]: [0mGET /api/admin/me [36m304[0m 2.363 ms - -[0m
+2026-03-12 13:49:35 [info]: [0mGET /api/designs [36m304[0m 2.775 ms - -[0m
+2026-03-12 13:49:35 [info]: [0mGET /api/custom-orders [36m304[0m 12.082 ms - -[0m
+2026-03-12 13:49:35 [info]: [0mGET /api/inquiries [36m304[0m 13.087 ms - -[0m
+2026-03-12 13:49:38 [info]: [0mGET /api/designs [36m304[0m 2.730 ms - -[0m
+2026-03-12 13:49:42 [info]: [0mGET /api/designs?category=collection [32m200[0m 2.369 ms - 36[0m
+2026-03-12 13:50:46 [info]: [0mPOST /api/designs [32m201[0m 289.346 ms - 327[0m
+2026-03-12 13:50:46 [info]: [0mGET /api/designs?category=collection [32m200[0m 86.157 ms - 339[0m
+2026-03-12 13:50:46 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [32m200[0m 5.727 ms - 237727[0m
+2026-03-12 13:51:10 [info]: [0mGET /api/designs?category=new_arrival [32m200[0m 2.455 ms - 36[0m
+2026-03-12 13:51:11 [info]: [0mGET /api/designs?category=collection [36m304[0m 2.833 ms - -[0m
+2026-03-12 13:51:13 [info]: [0mGET /api/designs [32m200[0m 2.857 ms - 339[0m
+2026-03-12 13:51:31 [info]: [0mGET /api/designs?category=collection [36m304[0m 4.522 ms - -[0m
+2026-03-12 13:58:10 [info]: [0mGET /api/admin/me [36m304[0m 3.121 ms - -[0m
+2026-03-12 13:58:10 [info]: [0mGET /api/designs [36m304[0m 2.419 ms - -[0m
+2026-03-12 13:58:10 [info]: [0mGET /api/custom-orders [36m304[0m 9.558 ms - -[0m
+2026-03-12 13:58:10 [info]: [0mGET /api/inquiries [36m304[0m 11.211 ms - -[0m
+2026-03-12 13:58:20 [info]: [0mGET /api/designs [36m304[0m 3.860 ms - -[0m
+2026-03-12 13:58:20 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [36m304[0m 210.331 ms - -[0m
+2026-03-12 14:02:57 [info]: [0mGET /api/designs?category=gallery [32m200[0m 2.951 ms - 36[0m
+2026-03-12 14:03:15 [info]: [0mGET /api/designs?category=new_arrival [32m200[0m 2.730 ms - 36[0m
+2026-03-12 14:03:39 [info]: [0mGET /api/designs?category=gallery [36m304[0m 2.352 ms - -[0m
+2026-03-12 14:03:45 [info]: [0mGET /api/designs?category=new_arrival [36m304[0m 1.996 ms - -[0m
+2026-03-12 14:05:43 [info]: [0mHEAD /api/designs [32m200[0m 1.952 ms - 339[0m
+2026-03-12 14:05:43 [info]: [0mGET /api/designs [32m200[0m 1.781 ms - 339[0m
+2026-03-12 14:06:55 [info]: [0mHEAD /api/designs?category=collection [32m200[0m 2.135 ms - 339[0m
+2026-03-12 14:06:55 [info]: [0mGET /api/designs?category=collection [32m200[0m 2.346 ms - 339[0m
+2026-03-12 14:08:55 [info]: [0mHEAD /api/designs?category=new_arrival [32m200[0m 2.715 ms - 36[0m
+2026-03-12 14:08:55 [info]: [0mGET /api/designs?category=new_arrival [32m200[0m 1.916 ms - 36[0m
+2026-03-12 14:20:15 [info]: [0mGET /api/designs?category=collection [32m200[0m 3.629 ms - 339[0m
+2026-03-12 14:20:16 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [32m200[0m 38.041 ms - 237727[0m
+2026-03-12 14:27:01 [info]: [0mPOST /api/custom-orders [33m422[0m 355.748 ms - -[0m
+2026-03-12 14:28:46 [info]: [0mGET /api/designs?category=gallery [36m304[0m 3.328 ms - -[0m
+2026-03-12 14:36:59 [info]: [0mGET /api/designs?category=gallery [36m304[0m 2.891 ms - -[0m
+2026-03-12 14:46:42 [info]: [0mGET /api/designs?category=gallery [32m200[0m 2.259 ms - 36[0m
+2026-03-12 14:47:00 [info]: [0mGET /api/designs?category=collection [32m200[0m 5.165 ms - 339[0m
+2026-03-12 14:47:01 [info]: [0mGET /uploads/designs/design-1773323445898-519445358.jpg [32m200[0m 130.444 ms - 237727[0m
+2026-03-12 14:51:20 [info]: [0mPOST /api/custom-orders [33m422[0m 57.446 ms - -[0m
+2026-03-12 14:51:35 [info]: [0mPOST /api/custom-orders [33m422[0m 71.715 ms - -[0m
+2026-03-12 14:51:43 [info]: [0mPOST /api/custom-orders [33m422[0m 7.598 ms - -[0m
+2026-03-12 14:51:58 [info]: [0mPOST /api/custom-orders [33m422[0m 5.506 ms - -[0m
+2026-03-12 14:52:19 [info]: [0mPOST /api/custom-orders [33m422[0m 7.113 ms - -[0m
+2026-03-12 14:54:40 [info]: [0mGET /api/designs?category=gallery [36m304[0m 2.994 ms - -[0m
+2026-03-12 14:55:54 [info]: SIGINT – shutting down…
+2026-03-12 14:55:54 [warn]: MongoDB disconnected.

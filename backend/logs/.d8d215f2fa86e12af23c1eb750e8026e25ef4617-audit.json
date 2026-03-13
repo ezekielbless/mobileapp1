@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\LEGENDARY\\Desktop\\fashionhub\\backend\\logs\\.d8d215f2fa86e12af23c1eb750e8026e25ef4617-audit.json",
+    "files": [
+        {
+            "date": 1772643514793,
+            "name": "C:\\Users\\LEGENDARY\\Desktop\\fashionhub\\backend\\logs\\combined-2026-03-04.log",
+            "hash": "404229d8e588c34856ca7b10cb69339c5445aad40938be4bf693bbe3f9fa8b2f"
+        },
+        {
+            "date": 1772704775929,
+            "name": "C:\\Users\\LEGENDARY\\Desktop\\fashionhub\\backend\\logs\\combined-2026-03-05.log",
+            "hash": "0ef6a9cae76fadb067781ed075a6bf022aab05228e0d375eed2895432cccff7b"
+        }
+    ],
+    "hashType": "sha256"
+}
